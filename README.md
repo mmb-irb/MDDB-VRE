@@ -12,7 +12,7 @@ This repo contains the basic **VRE** for the [**MDDB**](https://mddbr.eu/) proje
 git clone [git@mmb.irbbarcelona.org:22124]:gbayarri/mddb-vre.git
 ```
 
-2. Install node modules:
+2. Install node modules (Node.js 22.22.3+ or 24.15+ is required by Nuxt 4):
 
 ```bash
 npm install
